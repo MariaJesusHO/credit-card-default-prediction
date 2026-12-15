@@ -2,7 +2,7 @@
 
 A comparative experimental study of supervised machine learning, unsupervised customer segmentation and deep learning for credit risk assessment.
 
-`Python` Â· `Machine Learning` Â· `Deep Learning` Â· `Statistical Validation`
+`Python` | `Machine Learning` | `Deep Learning` | `Statistical Validation`
 
 ## Project Overview
 
@@ -70,7 +70,7 @@ The main experiments follow a common evaluation framework:
 
 ### Supervised Learning
 
-- Dummy Classifier â€” baseline
+- Dummy Classifier - baseline
 
 - Decision Tree
 
@@ -160,21 +160,14 @@ Compared with the balanced F1 scenario, the precision-oriented threshold reduced
 ## Repository Structure
 
 ```
-
 credit-card-default-prediction/
-
-â”œâ”€â”€ notebooks/
-
-â”‚   â”œâ”€â”€ supervised.ipynb
-
-â”‚   â””â”€â”€ unsupervised-deep-learning.ipynb
-
-â”œâ”€â”€ .gitignore
-
-â”œâ”€â”€ requirements.txt
-
-â””â”€â”€ README.md
-
+|-- notebooks/
+|   |-- supervised.ipynb
+|   `-- unsupervised-deep-learning.ipynb
+|-- .gitattributes
+|-- .gitignore
+|-- requirements.txt
+`-- README.md
 ```
 
 - `supervised.ipynb`: exploratory data analysis, preprocessing, supervised classification and model benchmarking.
@@ -259,12 +252,12 @@ This project was developed as a collaborative academic research study for the Da
 
 ### Research Team
 
-- MarÃ­a JesÃºs Huacha Olivos
+- Maria Jesus Huacha Olivos
 - Maribel Alejandra Pilquinao Manquel
-- Nilsa Milvia Garrido DÃ­az
-- Bryan JesÃºs Corpus HuamanÃ­
+- Nilsa Milvia Garrido Diaz
+- Bryan Jesus Corpus Huamani
 
-### Individual Contribution â€” MarÃ­a JesÃºs Huacha Olivos
+### Individual Contribution - Maria Jesus Huacha Olivos
 
 My contributions to the research included:
 
