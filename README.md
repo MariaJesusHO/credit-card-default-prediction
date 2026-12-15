@@ -414,22 +414,30 @@ This project is intended for academic research and experimentation, not producti
 
 \## Academic Context
 
+This project was developed as a collaborative academic research study for the Data Analytics and Predictive Systems course within the Systems Engineering programme at Universidad Peruana de Ciencias Aplicadas (UPC), Peru, in 2026.
 
+### Research Team
 
-Developed as a collaborative academic research project for the Data Analytics and Predictive Systems course within the Systems Engineering programme at Universidad Peruana de Ciencias Aplicadas (UPC), Peru, in 2026.
+- María Jesús Huacha Olivos
+- Maribel Alejandra Pilquinao Manquel
+- Nilsa Milvia Garrido Díaz
+- Bryan Jesús Corpus Huamaní
 
+### Individual Contribution — María Jesús Huacha Olivos
 
+My contributions to the research included:
 
-This repository documents the experimental work and its subsequent technical preparation for reproducibility and portfolio presentation.
+- Exploratory data analysis, data preprocessing and class imbalance assessment.
+- Experimentation with supervised learning models, including Decision Tree, Random Forest and Gradient Boosting.
+- Customer segmentation using K-Means and autoencoder-based feature representations.
+- Experimentation with multilayer perceptron (MLP) architectures.
+- Integration and consolidation of the group's experimental implementations into the two final research notebooks.
+- Review of experimental methodology, including training and validation procedures, potential data leakage and consistency across model comparisons.
+- Comparative analysis of model performance, decision thresholds and the trade-off between default detection and false alarms.
 
+The final notebooks represent a consolidation of collaborative research contributions. This repository also documents my subsequent work on environment reconstruction, reproducibility, version control and technical documentation.
 
-
-\### Individual Contribution
-
-
-
-My contributions included dataset analysis, model evaluation, reviewing training and validation procedures, investigating potential data leakage, and analysing the trade-offs between default detection and false alarms.
-
+The original research results are preserved, and any subsequent experiments will be documented separately.
 
 
 \## References
