@@ -1,0 +1,25 @@
+# Credit Card Default Prediction
+# Reconstructed environment: December 2026
+# Python version: 3.13.18
+# Platform: Windows x86-64
+
+# Data acquisition
+ucimlrepo==0.0.7
+
+# Numerical computing and data processing
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+
+# Data visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Machine learning
+scikit-learn==1.10.0
+
+# Deep learning
+tensorflow==2.21.0
+
+# Jupyter kernel
+ipykernel==7.4.0

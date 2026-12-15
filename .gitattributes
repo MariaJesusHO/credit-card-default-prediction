@@ -1,0 +1,10 @@
+# Normalize text files
+* text=auto
+
+# Use consistent line endings across platforms
+*.ipynb text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
