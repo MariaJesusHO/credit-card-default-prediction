@@ -35,7 +35,7 @@ The study uses the **Default of Credit Card Clients** dataset from the UCI Machi
 | Predictor variables | 23 |
 | Target variable | Binary default indicator |
 | Default rate after cleaning | Approximately 22.3% |
-| Historical period | Aprilâ€“September 2005 |
+| Historical period | April-September 2005 |
 | Geographic context | Taiwan |
 
 The dataset includes demographic information, credit limits, monthly repayment status, billed amounts and payment amounts.
@@ -104,20 +104,22 @@ The recurrent architectures process six months of financial history in chronolog
 
 ### Predictive Model Comparison
 
-Results from the main held-out test set, as reported in the original academic study.
+Results from the held-out test set following local reproduction in the reconstructed Python environment.
 
 | Model | ROC-AUC | Average Precision | F1-score |
 |---|---:|---:|---:|
 | Decision Tree | 0.756 | 0.515 | 0.534 |
-| Random Forest | 0.775 | 0.554 | 0.538 |
+| Random Forest | 0.780 | 0.551 | 0.535 |
 | Gradient Boosting | 0.778 | 0.559 | 0.540 |
-| MLP | 0.774 | 0.543 | 0.543 |
-| LSTM | 0.777 | 0.556 | 0.547 |
-| GRU | 0.779 | 0.553 | 0.543 |
+| MLP | 0.773 | 0.543 | 0.538 |
+| LSTM | 0.777 | 0.557 | 0.546 |
+| GRU | 0.780 | 0.553 | 0.543 |
 
-Although GRU achieved a marginally higher ROC-AUC, paired bootstrap comparisons did not establish a statistically significant improvement over Gradient Boosting.
+Random Forest and GRU achieved the highest ROC-AUC values at the reported precision. However, paired bootstrap comparisons did not demonstrate a statistically significant ROC-AUC improvement for any neural architecture over Gradient Boosting.
 
-Gradient Boosting remained the recommended predictive model due to its competitive performance, lower computational cost and relative interpretability.
+Gradient Boosting remained the preferred predictive model within the experimental study due to its competitive performance, computational efficiency and relative interpretability.
+
+Historical academic results and differences observed during local reproduction are documented in the [Reproducibility Audit](docs/reproducibility-audit.md).
 
 ### Customer Risk Segmentation
 
@@ -140,7 +142,7 @@ Changing the decision threshold produced substantial differences in operational 
 | Scenario | Threshold | Defaults detected | False alarms |
 |---|---:|---:|---:|
 | Fewer false alarms | 0.72 | 540 | 264 |
-| Balanced F1 | 0.55 | 760 | 733 |
+| Balanced F1 | 0.55 | 759 | 733 |
 | Higher default detection | 0.40 | 998 | 1,672 |
 
 Compared with the balanced F1 scenario, the precision-oriented threshold reduced false alarms by approximately 64%, at the cost of detecting fewer defaults.
@@ -161,6 +163,8 @@ Compared with the balanced F1 scenario, the precision-oriented threshold reduced
 
 ```
 credit-card-default-prediction/
+|-- docs/
+|   `-- reproducibility-audit.md
 |-- notebooks/
 |   |-- supervised.ipynb
 |   `-- unsupervised-deep-learning.ipynb
@@ -224,11 +228,19 @@ An internet connection is required to retrieve the dataset from UCI.
 
 ### Reproducibility Status
 
-The original notebook outputs are preserved as a record of the academic experiments.
+Both research notebooks have been successfully executed locally using the reconstructed `credit-risk` environment.
 
-Package installation and imports have been verified in the reconstructed environment. Full experimental reproduction remains pending.
+The notebooks have been translated into British English and rerun to regenerate their tables, visualisations and experimental outputs. The locally reproduced results broadly support the original research findings.
+
+- Original academic implementation: Git tag `v1.0-academic`.
+- Current implementation: English notebooks with locally reproduced results.
+- Environment: Python 3.13.18, Windows x86-64.
+- Dependencies: pinned in `requirements.txt`.
+- Experimental audit: [Reproducibility Audit](docs/reproducibility-audit.md).
 
 The complete historical Colab environment could not be recovered. Differences in software versions, hardware and numerical operations may affect subsequent results.
+
+Computational reproduction has been completed in the reconstructed environment. Independent scientific replication, comprehensive methodological auditing and statistical equivalence remain unestablished.
 
 ## Limitations & Future Work
 
@@ -283,7 +295,7 @@ Yeh, I.-C. (2009). Default of Credit Card Clients. UCI Machine Learning Reposito
 
 https://doi.org/10.24432/C55S3H
 
-Yeh, I.-C., & Lien, C.-H. (2009). The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients. *Expert Systems with Applications, 36*(2), 2473â€“2480.
+Yeh, I.-C., & Lien, C.-H. (2009). The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients. *Expert Systems with Applications, 36*(2), 2473-2480.
 
 https://doi.org/10.1016/j.eswa.2007.12.020
 
