@@ -12,6 +12,14 @@ This project investigates the effectiveness of traditional machine learning algo
 
 Inspired by Bhandary and Ghosh (2025), the study extends the reference research by exploring class imbalance, decision threshold optimisation, behavioural feature engineering, customer segmentation and statistical model comparison.
 
+## Research Notebooks
+
+| Notebook | Research Focus |
+|---|---|
+| [Supervised Learning](notebooks/supervised.ipynb) | Exploratory data analysis, preprocessing, class imbalance, supervised classification and decision threshold optimisation. |
+| [Unsupervised Learning & Deep Learning](notebooks/unsupervised-deep-learning.ipynb) | Customer segmentation, representation learning, neural network architectures and statistical model comparison. |
+| [Reproducibility Audit](docs/reproducibility-audit.md) | Environment reconstruction, experimental reproduction and analysis of discrepancies with the original academic results. |
+
 ## Research Objectives
 
 - Compare supervised learning algorithms for credit card default prediction.
@@ -173,10 +181,6 @@ credit-card-default-prediction/
 |-- requirements.txt
 `-- README.md
 ```
-
-- `supervised.ipynb`: exploratory data analysis, preprocessing, supervised classification and model benchmarking.
-
-- `unsupervised-deep-learning.ipynb`: customer segmentation, neural network architectures, statistical comparisons, decision thresholds and robustness experiments.
 
 - `requirements.txt`: pinned direct dependencies for the reconstructed local environment.
 
